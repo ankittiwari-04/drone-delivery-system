@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "static-global-1",
+        "name": "Global Static FRZ - New Delhi",
+        "radius": 5000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.1000, 28.5562]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "static-global-2",
+        "name": "Global Static FRZ - Heathrow",
+        "radius": 8000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.454295, 51.470022]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "static-global-3",
+        "name": "Global Static FRZ - JFK",
+        "radius": 8000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.7781, 40.6413]
+      }
+    }
+  ]
+}
